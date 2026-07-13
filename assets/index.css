@@ -1,0 +1,681 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  justify-content: space-around;
+  align-items: center;
+  display: flex;
+
+  background: linear-gradient(90deg, #1a1a1a 0%, #262626 50%, #4a0e17 100%);
+}
+
+header img {
+  height: 12pc;
+  width: 20pc;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 10rem;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: #e0e0e0;
+  font-size: 18px;
+  font-family: "Oswald", sans-serif; /* Tipografía fuerte */
+  font-weight: 600;
+  text-transform: uppercase; /* Todo en mayúsculas */
+  transition: color 0.3s ease; /* Transición suave para el hover */
+}
+nav a:hover {
+  color: #ff3d3d;
+}
+
+/* Instalaciones*/
+
+/* Fondo general del main/sección */
+.instalaciones {
+  background-color: #161616;
+  padding: 60px 5%;
+  text-align: center;
+  background-color: #4a0f18;
+  opacity: 1;
+  background-image:
+    conic-gradient(
+      from 60deg at 56.25% calc(425% / 6),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    ),
+    conic-gradient(
+      from 60deg at 56.25% calc(425% / 6),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    ),
+    conic-gradient(
+      from 180deg at 43.75% calc(425% / 6),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    ),
+    conic-gradient(
+      from 180deg at 43.75% calc(425% / 6),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    ),
+    conic-gradient(
+      from -60deg at 50% calc(175% / 12),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    ),
+    conic-gradient(
+      from -60deg at 50% calc(175% / 12),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    );
+  background-position:
+    0 0,
+    24px 42px,
+    0 0,
+    24px 42px,
+    24px 0,
+    0 42px;
+  background-size: 48px 84px;
+}
+
+.titulo-seccion {
+  color: #ffffff;
+  font-family: "Oswald", sans-serif;
+  font-size: 36px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+/* Línea roja decorativa debajo del título */
+.titulo-seccion::after {
+  content: "";
+  display: block;
+  width: 500px;
+  height: 4px;
+  background-color: #ff3d3d;
+  margin: 10px auto 0 auto;
+}
+
+/* Contenedor Flexbox */
+.contenedor-zonas {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Tarjetas */
+.zona-card {
+  background-color: #0d0d0d;
+  border: 1px solid #262626;
+  border-radius: 4px;
+  overflow: hidden;
+  width: 45%;
+  min-width: 300px;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Hover de la tarjeta: se eleva y brilla en rojo */
+.zona-card:hover {
+  transform: translateY(-5px);
+  border-color: #ff3d3d;
+  box-shadow: 0 10px 20px rgba(255, 61, 61, 0.2);
+}
+
+/* Espacio para colocar tus imágenes de Kratos */
+.zona-imagen-fuerza,
+.zona-imagen-cardio {
+  height: 350px;
+  background-size: cover;
+  background-position: center;
+}
+
+.zona-imagen-fuerza {
+  background-image: url("./img/2.png"); /* Colocás la parte izquierda de watermarked_img_10602448480347219782.png */
+  background-size: cover;
+}
+
+.zona-imagen-cardio {
+  background-image: url("./img/1.png"); /* Colocás la parte derecha de watermarked_img_10602448480347219782.png */
+  background-size: cover;
+}
+
+/* Textos de las tarjetas */
+.zona-info {
+  padding: 25px;
+  text-align: left;
+}
+
+.zona-info h3 {
+  color: #ff3d3d;
+  font-family: "Oswald", sans-serif;
+  font-size: 24px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.zona-info p {
+  color: #b3b3b3;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.FuerzaYvolumen {
+  background-color: #4a0e17;
+  height: 40rem;
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(./img/kratos.jpg);
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 0 30px rgba(255, 0, 0, 0.6);
+}
+.zona-informacion h3 {
+  color: #ffffff;
+  font-family: "Oswald", sans-serif;
+  font-size: 4rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  padding-top: 5rem;
+  text-align: center;
+  padding-bottom: 4rem;
+}
+
+.zona-informacion p {
+  font-family: "Oswald", sans-serif;
+  font-size: 2rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  padding-top: 5rem;
+  text-align: center;
+  padding-bottom: 4rem;
+  color: #ffffff;
+}
+
+/* cards */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #111;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  padding: 4rem;
+  background-image:
+    conic-gradient(
+      from 60deg at 56.25% calc(425% / 6),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    ),
+    conic-gradient(
+      from 60deg at 56.25% calc(425% / 6),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    ),
+    conic-gradient(
+      from 180deg at 43.75% calc(425% / 6),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    ),
+    conic-gradient(
+      from 180deg at 43.75% calc(425% / 6),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    ),
+    conic-gradient(
+      from -60deg at 50% calc(175% / 12),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    ),
+    conic-gradient(
+      from -60deg at 50% calc(175% / 12),
+      transparent 0deg,
+      transparent 0.5deg,
+      #000000 0.5deg,
+      #000000 119.5deg,
+      transparent 119.5deg,
+      transparent 120deg
+    );
+  background-position:
+    0 0,
+    24px 42px,
+    0 0,
+    24px 42px,
+    24px 0,
+    0 42px;
+  background-size: 48px 84px;
+}
+
+.card {
+  width: 420px;
+  height: 550px;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+
+  background-image: url(./img/pexels-foadshariyati-29639963.jpg);
+  background-size: cover;
+  background-position: center;
+
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-15px) scale(1.03);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.85));
+
+  transition: 0.4s;
+}
+
+.card:hover::before {
+  background: linear-gradient(rgba(74, 14, 23, 0.2), rgba(74, 14, 23, 0.95));
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  padding: 2rem;
+
+  color: white;
+  z-index: 2;
+
+  transform: translateY(60px);
+  transition: 0.4s;
+}
+
+.card:hover .overlay {
+  transform: translateY(0);
+}
+
+.overlay h3 {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+.overlay p {
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.overlay a {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+
+  background: #8b0000;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+
+  transition: 0.3s;
+}
+
+.overlay a:hover {
+  background: #b30000;
+}
+
+.card1 {
+  background-image: url(./img/pexels-foadshariyati-29526371.jpg);
+}
+.card2 {
+  background-image: url(./img/pexels-foadshariyati-29639963.jpg);
+}
+.card3 {
+  background-image: url(./img/pexels-foadshariyati-29392546.jpg);
+}
+.card4 {
+  background-image: url(./img/pexels-william-silva-dos-santos-2147885512-29810446.jpg);
+}
+.card5 {
+  background-image: url(./img/pexels-allen-boguslavsky-1344061-34761566.jpg);
+}
+.card6 {
+  background-image: url(./img/pexels-cottonbro-7690215.jpg);
+}
+
+.Cardio {
+  background-color: #4a0e17;
+  height: 40rem;
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.8)),
+    url(./img/vista.kratos.jpg);
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 0 30px rgba(18, 244, 248, 0.6);
+}
+
+.zona-informacion h3 {
+  color: #ffffff;
+  font-family: "Oswald", sans-serif;
+  font-size: 4rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  padding-top: 5rem;
+  text-align: center;
+  padding-bottom: 4rem;
+}
+
+.zona-informacion p {
+  font-family: "Oswald", sans-serif;
+  font-size: 2rem;
+  text-transform: uppercase;
+  text-align: center;
+  color: #ffffff;
+
+  padding-top: 5rem;
+  padding-bottom: 4rem;
+
+  max-width: 100rem; /* limita el ancho del texto */
+  margin: 0 auto; /* lo centra horizontalmente */
+}
+
+.card4:hover::before {
+  background: linear-gradient(rgba(74, 14, 23, 0.2), rgba(57, 180, 250, 0.95));
+}
+.card5:hover::before {
+  background: linear-gradient(rgba(74, 14, 23, 0.2), rgba(57, 180, 250, 0.95));
+}
+.card6:hover::before {
+  background: linear-gradient(rgba(74, 14, 23, 0.2), rgba(57, 180, 250, 0.95));
+}
+
+.nosotros {
+  background-color: #4a0e17;
+  height: 40rem;
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.8)),
+    url(./img/registrate.jpg);
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 0 30px rgba(248, 229, 18, 0.6);
+}
+
+/* formulario */
+
+h2 {
+  font-size: 3rem;
+  text-align: center;
+  padding: 3rem;
+  color: white;
+}
+
+/* Contenedor principal */
+.contacto {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Tarjeta del formulario */
+.form {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Etiquetas */
+.form p {
+  color: white;
+  margin-bottom: 1.2rem;
+  font-weight: bold;
+}
+
+/* Inputs */
+.form input {
+  width: 100%;
+  padding: 1rem;
+  margin-top: 0.5rem;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+/* Botón */
+.form button {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 10px;
+  background: #8b0000;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: #b30000;
+}
+
+/* Contenedor del mapa */
+.mapa {
+  flex: 1;
+  min-width: 300px;
+  max-width: 650px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Iframe */
+.mapa iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 450px;
+  border: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contacto {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .form,
+  .mapa {
+    max-width: 100%;
+  }
+}
+
+/* footer*/
+
+/* ===== FOOTER ===== */
+
+.footer {
+  background: #0b0b0b;
+  color: #fff;
+  margin-top: 5rem;
+  border-top: 3px solid #8b0000;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.footer-logo {
+  flex: 1 1 250px;
+}
+
+.footer-logo h3 {
+  color: #8b0000;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.footer-logo p {
+  color: #cfcfcf;
+  line-height: 1.6;
+}
+
+.footer-links,
+.footer-contacto,
+.footer-redes {
+  flex: 1 1 180px;
+}
+
+.footer h4 {
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.footer ul {
+  list-style: none;
+}
+
+.footer ul li {
+  margin-bottom: 0.7rem;
+}
+
+.footer a {
+  color: #cfcfcf;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: #8b0000;
+}
+
+.footer-contacto p {
+  color: #cfcfcf;
+  margin-bottom: 0.7rem;
+}
+
+.redes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom p {
+  color: #a0a0a0;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+}
